@@ -29,15 +29,13 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+          cache: gradle
 
       - name: Install required SDK/NDK/CMake packages
         run: |
           SDKMANAGER="$(ls -d "${ANDROID_HOME:-/usr/local/lib/android/sdk}"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -n 1)"
           yes | "$SDKMANAGER" --licenses >/dev/null || true
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
-
-      - name: Set up Gradle cache
-        uses: gradle/actions/setup-gradle@v4
 
       - name: Prepare release signing keystore (if configured)
         id: signing
