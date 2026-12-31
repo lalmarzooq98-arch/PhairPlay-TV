@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml — Arabic (العربية)
+
+    Complete RTL localization matching every key and format placeholder of
+    res/values/strings.xml.
+-->
+<resources>
+
+    <!-- ── App-wide ────────────────────────────────────────────── -->
+    <string name="app_name">PhairPlay</string>
+
+    <!-- ── Navigation ──────────────────────────────────────────── -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- ── HomeFragment ────────────────────────────────────────── -->
+    <string name="home_title">جاهز للاتصال</string>
+    <!-- %1$s = device name shown in sender pickers -->
+    <string name="home_device_visible_as">ظاهر باسم: %1$s</string>
+
+    <!-- ── Protocol names ──────────────────────────────────────── -->
+    <string name="protocol_airplay">AirPlay</string>
+    <string name="protocol_miracast">Miracast</string>
+    <string name="protocol_cast">Cast</string>
+    <string name="protocol_dlna">DLNA</string>
+
+    <!-- ── Protocol states (shown in status cards) ─────────────── -->
+    <string name="protocol_state_disabled">معطّل</string>
+    <string name="protocol_state_advertising">جاهز للبث</string>
+    <string name="protocol_state_connected">متصل</string>
+    <string name="protocol_state_error">خطأ</string>
+
+    <!-- ── Protocol card detail lines ──────────────────────────── -->
+    <string name="protocol_detail_disabled">فعّله من الإعدادات</string>
+    <string name="protocol_detail_service_stopped">شغّل الخدمة ليظهر التلفاز على الشبكة</string>
+    <string name="protocol_detail_restarting">جارٍ إعادة تشغيل المستقبل…</string>
+    <string name="protocol_detail_waiting">بانتظار جهاز مرسل…</string>
+    <!-- %1$s = sender display name -->
+    <string name="protocol_detail_connected">جارٍ العرض من %1$s</string>
+    <string name="protocol_detail_error">تحقق من اتصال Wi-Fi أو الشبكة</string>
+
+    <!-- ── Service states (header badge) ───────────────────────── -->
+    <string name="service_state_running">تعمل</string>
+    <string name="service_state_stopped">متوقفة</string>
+    <string name="service_state_restarting">إعادة تشغيل…</string>
+    <string name="service_state_error">خطأ</string>
+
+    <!-- ── Section headers ─────────────────────────────────────── -->
+    <string name="section_protocols">البروتوكولات</string>
+    <string name="section_controls">التحكم في الخدمة</string>
+
+    <!-- ── Control buttons ─────────────────────────────────────── -->
+    <string name="action_start">تشغيل</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_restart">إعادة تشغيل</string>
+
+    <!-- ── Notification ────────────────────────────────────────── -->
+    <string name="notification_channel_name">خدمة PhairPlay</string>
+    <string name="notification_channel_description">إشعار دائم لخدمة استقبال AirPlay وMiracast وCast وDLNA</string>
+    <string name="notification_status_running">المستقبل نشط — ظاهر على الشبكة المحلية</string>
+    <string name="notification_status_stopped">تم إيقاف المستقبل</string>
+    <!-- %1$s = sender device name -->
+    <string name="notification_status_streaming">جارٍ العرض من %1$s</string>
+
+    <!-- ── Settings section headers ────────────────────────────── -->
+    <string name="settings_section_display">العرض</string>
+    <string name="settings_section_protocols">البروتوكولات</string>
+    <string name="settings_section_airplay">AirPlay</string>
+    <string name="settings_section_service">الخدمة</string>
+    <string name="settings_section_developer">المطوّر</string>
+    <string name="settings_section_about">حول التطبيق</string>
+
+    <!-- ── Settings row labels ─────────────────────────────────── -->
+    <string name="setting_display_name">اسم الجهاز</string>
+    <string name="setting_display_name_system_default">استخدام اسم التلفاز الافتراضي</string>
+    <string name="setting_display_name_dialog_hint">اتركه فارغاً لاستخدام اسم التلفاز الافتراضي</string>
+    <string name="setting_display_name_reset">إعادة للافتراضي</string>
+    <!-- %1$s = the actual mDNS-registered name (may differ from entered name on collision) -->
+    <string name="setting_display_name_collision_note">مسجّل باسم: %1$s</string>
+    <string name="setting_airplay_enabled">مستقبل AirPlay</string>
+    <string name="setting_airplay_subtitle">للبث من iPhone وiPad وMac عبر Wi-Fi أو Ethernet</string>
+    <string name="setting_miracast_enabled">مستقبل Miracast</string>
+    <string name="miracast_location_rationale">يتطلب نظام Android إذن الموقع الدقيق لاستخدام Wi-Fi Direct حتى تجد الأجهزة هذا المستقبل. التطبيق لا يقرأ أو يخزّن موقعك.</string>
+    <string name="miracast_location_denied">لتفعيل Miracast، اسمح بإذن الموقع الدقيق للتطبيق من إعدادات Android.</string>
+    <string name="miracast_rationale">يحتاج Miracast إلى إذن الأجهزة القريبة للإعلان عن المستقبل عبر Wi-Fi Direct. التطبيق لا يستخدم موقعك.</string>
+    <string name="miracast_denied">لتفعيل Miracast، اسمح بإذن الأجهزة القريبة من إعدادات التطبيق في Android.</string>
+    <string name="setting_miracast_subtitle">للبث من Android وWindows عبر Wi-Fi Direct</string>
+    <string name="setting_cast_enabled">مستقبل Google Cast</string>
+    <string name="setting_cast_subtitle">للاتصال من Chrome وAndroid (يتطلب Cast App ID)</string>
+    <string name="setting_dlna_enabled">مستقبل DLNA MediaRenderer</string>
+    <string name="setting_dlna_subtitle">للظهور في VLC وBubbleUPnP وSmart View وWindows عبر Wi-Fi أو Ethernet</string>
+    <string name="setting_mirror_audio">نقل الصوت مع الشاشة</string>
+    <string name="setting_mirror_audio_subtitle">تشغيل صوت الجوال أو الجهاز أثناء عكس الشاشة</string>
+    <string name="setting_pin_auth">طلب رمز اقتران PIN</string>
+    <string name="setting_pin_auth_subtitle">عرض رمز على التلفاز يجب إدخاله عند الاتصال</string>
+    <string name="setting_start_on_boot">التشغيل التلقائي مع التلفاز</string>
+    <string name="setting_debug_overlay">طبقة معلومات الأداء</string>
+    <string name="setting_debug_overlay_subtitle">عرض عدد الإطارات FPS والزمن أثناء البث</string>
+    <string name="setting_force_high_res">دقة أعلى (1440p)</string>
+    <string name="setting_force_high_res_subtitle">صورة أوضح وتستهلك معالجة أكبر (الإيقاف = 1080p)</string>
+    <string name="setting_version">الإصدار</string>
+    <string name="setting_reset_defaults">استعادة الإعدادات الافتراضية</string>
+
+    <!-- ── Waiting screen (legacy, used by WaitingScreen view) ─── -->
+    <string name="waiting_title">جاهز لاستقبال AirPlay</string>
+    <string name="waiting_subtitle">افتح عكس الشاشة (Screen Mirroring) في iPhone أو Mac واختر هذا الجهاز</string>
+    <string name="waiting_device_label">هذا الجهاز:</string>
+    <string name="streaming_hint">اضغط زر الرجوع لإيقاف العرض</string>
+
+    <!-- ── Now playing (audio-only screen) ─────────────────────── -->
+    <string name="now_playing_audio">تشغيل الصوت</string>
+    <string name="now_playing_from">صوت من %1$s</string>
+
+    <!-- ── Pairing PIN (access control) ─────────────────────────── -->
+    <string name="pairing_pin_title">رمز اقتران AirPlay</string>
+    <string name="pairing_pin_hint">أدخل هذا الرمز في جهازك للاتصال</string>
+
+    <!-- ── Error messages ──────────────────────────────────────── -->
+    <string name="error_network_unavailable">لا يوجد اتصال بالشبكة. يرجى التوصيل بـ Wi-Fi أو كيبل Ethernet.</string>
+    <string name="error_mdns_failed">تعذّر الإعلان عن التلفاز في الشبكة المحلية.</string>
+    <string name="error_wifi_p2p_unavailable">Miracast غير مدعوم على هذا التلفاز.</string>
+    <string name="error_cast_unavailable">يتطلب Google Cast خدمات Google Play (غير متوفرة على هذا الجهاز).</string>
+
+    <!-- ── Accessibility ───────────────────────────────────────── -->
+    <string name="content_desc_airplay_icon">أيقونة بروتوكول AirPlay</string>
+    <string name="content_desc_miracast_icon">أيقونة بروتوكول Miracast</string>
+    <string name="content_desc_cast_icon">أيقونة بروتوكول Google Cast</string>
+    <string name="content_desc_dlna_icon">أيقونة بروتوكول DLNA</string>
+    <string name="content_desc_status_dot">مؤشر الحالة</string>
+
+    <string name="diagnostics_section_session">الجلسة النشطة</string>
+    <string name="diagnostics_session_none">لا يوجد بث حالياً</string>
+    <!-- ── Diagnostics screen (M14) ────────────────────────────────────── -->
+    <string name="diagnostics_title">تشخيص PhairPlay</string>
+    <string name="diagnostics_device">الجهاز</string>
+    <string name="diagnostics_address">العنوان المحلي</string>
+    <string name="diagnostics_version">الإصدار</string>
+    <string name="diagnostics_platform">المنصة</string>
+    <string name="diagnostics_service">الخدمة</string>
+    <string name="diagnostics_section_protocols">البروتوكولات</string>
+    <string name="diagnostics_section_ports">المنافذ</string>
+    <string name="diagnostics_section_self_test">الاختبار الذاتي</string>
+    <string name="diagnostics_unknown">غير معروف</string>
+    <string name="diagnostics_port_dlna_description">وصف DLNA</string>
+    <string name="diagnostics_port_ssdp">SSDP</string>
+    <string name="diagnostics_selftest_description">خادم الوصف</string>
+    <string name="diagnostics_selftest_ssdp">البث المتعدد SSDP</string>
+    <string name="diagnostics_selftest_airplay_port">منفذ AirPlay</string>
+    <string name="diagnostics_selftest_process">عملية التطبيق</string>
+    <string name="diagnostics_status_ok">سليم</string>
+    <string name="diagnostics_status_failed">فشل</string>
+    <string name="diagnostics_not_run_yet">لم يُنفّذ بعد</string>
+    <!-- %1$s = the address that was found -->
+    <string name="diagnostics_reason_no_address">لا يوجد عنوان IPv4 صالح (%1$s)</string>
+    <!-- %1$s = the endpoint, e.g. 127.0.0.1:7000 -->
+    <string name="diagnostics_reason_no_listener">لا يوجد مستمع على %1$s</string>
+    <string name="diagnostics_reason_port_unknown">المنفذ غير معروف — لا يوجد رد SSDP</string>
+    <!-- %1$s = the multicast group, %2$d = the timeout in milliseconds -->
+    <string name="diagnostics_reason_no_ssdp_answer">لا يوجد رد من %1$s خلال %2$d مللي ثانية</string>
+    <!-- %1$s = the reason the socket could not be opened -->
+    <string name="diagnostics_reason_socket_failed">فشل فتح مقبس البث المتعدد: %1$s</string>
+    <string name="diagnostics_reason_not_measured">غير مقاس</string>
+    <!-- %1$d = the HTTP status, %2$d = the length of the answer in bytes -->
+    <plurals name="diagnostics_detail_http_ok">
+        <item quantity="zero">HTTP %1$d، %2$d بايت</item>
+        <item quantity="one">HTTP %1$d، بايت واحد (%2$d)</item>
+        <item quantity="two">HTTP %1$d، بايتان (%2$d)</item>
+        <item quantity="few">HTTP %1$d، %2$d بايت</item>
+        <item quantity="many">HTTP %1$d، %2$d بايت</item>
+        <item quantity="other">HTTP %1$d، %2$d بايت</item>
+    </plurals>
+    <!-- %1$d = the HTTP status -->
+    <string name="diagnostics_detail_http_failed">HTTP %1$d</string>
+    <!-- %1$d = the resident memory of the app process in kilobytes -->
+    <string name="diagnostics_detail_resident_memory">الذاكرة المستخدمة %1$d كيلوبايت</string>
+    <string name="diagnostics_copy_button">نسخ التقرير</string>
+    <string name="diagnostics_selftest_button">تشغيل الاختبار الذاتي</string>
+    <string name="diagnostics_running">جارٍ تشغيل الاختبار الذاتي…</string>
+    <!-- %1$d = the number of failed checks, %2$d = the number of checks -->
+    <plurals name="diagnostics_finished">
+        <item quantity="zero">انتهى الاختبار الذاتي: نجحت جميع الفحوصات (%2$d)</item>
+        <item quantity="one">انتهى الاختبار الذاتي: فشل فحص واحد (%1$d) من أصل %2$d</item>
+        <item quantity="two">انتهى الاختبار الذاتي: فشل فحصان (%1$d) من أصل %2$d</item>
+        <item quantity="few">انتهى الاختبار الذاتي: فشل %1$d فحوصات من أصل %2$d</item>
+        <item quantity="many">انتهى الاختبار الذاتي: فشل %1$d فحصاً من أصل %2$d</item>
+        <item quantity="other">انتهى الاختبار الذاتي: فشل %1$d من أصل %2$d فحص</item>
+    </plurals>
+    <string name="diagnostics_copied">تم نسخ التقرير إلى الحافظة</string>
+    <string name="diagnostics_copy_failed">الحافظة غير متوفرة</string>
+    <string name="setting_diagnostics">التشخيص</string>
+    <string name="setting_diagnostics_subtitle">عرض حالة المستقبل وتشغيل اختبار ذاتي محلي</string>
+    <string name="setting_privacy">سياسة الخصوصية</string>
+    <string name="setting_privacy_subtitle">ما الذي يخزّنه التطبيق وما الذي يرسله</string>
+    <string name="privacy_policy_url">https://github.com/mazer666/PhairPlay/blob/main/PRIVACY.md</string>
+    <string name="privacy_policy_no_browser">لا يوجد متصفح على هذا التلفاز. سياسة الخصوصية متاحة على:\n\n%1$s</string>
+
+    <!-- The measured values of the app process against their budgets -->
+    <string name="diagnostics_status_over_budget">تجاوز الحد</string>
+    <string name="diagnostics_section_resources">الموارد</string>
+    <string name="diagnostics_resource_memory">الذاكرة RAM</string>
+    <string name="diagnostics_resource_cpu">المعالج CPU</string>
+    <!-- %1$s = the measured size, %2$s = the budget, %3$s = the outcome -->
+    <string name="diagnostics_resource_memory_value">%1$s / %2$s (%3$s)</string>
+    <!-- %1$s = the measured load, %2$s = the budget, %3$s = the outcome -->
+    <string name="diagnostics_resource_cpu_value">%1$s %% / %2$s %% (%3$s)</string>
+    <string name="diagnostics_resources_button">قياس الموارد</string>
+    <string name="diagnostics_resources_measuring">جارٍ قياس الموارد…</string>
+    <string name="diagnostics_resources_measured">تم قياس الموارد</string>
+
+</resources>
